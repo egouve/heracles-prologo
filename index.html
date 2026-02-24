@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Visual Novel — Prólogo (Protótipo)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app" id="app" aria-live="polite">
+    <header class="topbar">
+      <div class="brand">
+        <div class="dot" aria-hidden="true"></div>
+        <div>
+          <div class="title">Prólogo</div>
+          <div class="subtitle">Protótipo local (sem backend)</div>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <!-- Debug: toggle escondido (Ctrl+D / Cmd+D) -->
+        <button class="btn btn-ghost" id="btnToggleDebug" type="button" aria-label="Alternar painel debug">
+          Debug
+        </button>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="content" id="content"></div>
+
+      <div class="controls" id="controls"></div>
+
+      <div class="statusline" id="statusline" aria-hidden="true"></div>
+    </section>
+
+    <section class="debug hidden" id="debugPanel" aria-label="Painel debug (oculto)">
+      <div class="debug-header">
+        <strong>DEBUG</strong>
+        <span class="hint">Atalho: Ctrl+D / Cmd+D</span>
+      </div>
+      <pre class="debug-pre" id="debugPre"></pre>
+    </section>
+
+    <footer class="footer">
+      <span>Texto + botões • Local</span>
+      <span class="sep">•</span>
+      <span id="footerState"></span>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
